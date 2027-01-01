@@ -49,6 +49,10 @@ at every affected route:
 Run `npm audit` after a dependency change. Dependabot opens weekly update
 pull requests for npm and Docker and monthly ones for GitHub Actions.
 
+`overrides` in `package.json` gives `svgo` repaired versions of three packages,
+because `svgo` 4.1.0 still asks for versions with known holes. Remove the block
+when a newer `svgo` asks for `css-select` 7 by itself.
+
 ## Browser regression tests
 
 After `npm run verify` builds the site:
